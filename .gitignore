@@ -1,0 +1,28 @@
+# Arduino / C++
+*.o
+*.a
+*.so
+*.obj
+*.elf
+*.bin
+*.hex
+*.eep.hex
+*.dwf
+*.swp
+*~
+*.swd
+*.d
+*.dep
+*.map
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+output/
